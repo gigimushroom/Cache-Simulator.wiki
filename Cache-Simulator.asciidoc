@@ -4,6 +4,7 @@ simulates the hit/miss behavior of a cache memory on this trace, and outputs the
 misses, and evictions.
 
 How to use it:
+----
 Usage: ./csim-ref [-hv] -s <s> -E <E> -b <b> -t <tracefile>
 • -h: Optional help flag that prints usage info
 • -v: Optional verbose flag that displays trace info
@@ -17,7 +18,7 @@ The command-line arguments are based on the notation (s, E, and b) from page 597
 textbook. For example:
 linux> ./csim-ref -s 4 -E 1 -b 4 -t traces/yi.trace
 hits:4 misses:5 evictions:3
-
+----
 
 From CSAPP Cache lab.
 Reference:
