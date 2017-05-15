@@ -18,6 +18,9 @@ textbook. For example:
 linux> ./csim-ref -s 4 -E 1 -b 4 -t traces/yi.trace
 hits:4 misses:5 evictions:3
 
+
 From CSAPP Cache lab.
 Reference:
 http://csapp.cs.cmu.edu/3e/cachelab.pdf
+
+***
